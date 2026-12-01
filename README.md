@@ -1,26 +1,27 @@
 # Vedansh Verdia
 
-**M.Sc. Embedded Systems Engineering | University of Freiburg, Germany**
+**Embedded Systems Engineering · Real-Time Computing · Cyber-Physical Systems**
 
-I am an electronics and communication engineering graduate pursuing a master's in Embedded Systems Engineering. My interests lie at the intersection of real-time computing, firmware, cyber-physical systems and hardware–software co-design. I am particularly interested in building reliable embedded systems and translating research ideas into reproducible engineering implementations.
+M.Sc. Embedded Systems Engineering, University of Freiburg, Germany
 
-## Research interests
+I am an electronics and communication engineering graduate interested in reliable embedded computing, real-time software and hardware–software co-design. My goal is to connect rigorous engineering with reproducible research.
 
-- Real-time operating systems, scheduling and concurrency
-- Embedded firmware and deterministic communication
-- Cyber-physical systems and formal verification
-- Hardware–software co-design and system reliability
+## Focus areas
 
-## Engineering and research experience
+| Real-time systems | Embedded engineering | Research |
+| --- | --- | --- |
+| Scheduling and concurrency | Microcontroller firmware | Formal verification |
+| Synchronization and IPC | Hardware–software interfaces | Cyber-physical systems |
+| Timing and determinism | Networked embedded systems | System reliability |
 
-| Organization | Focus |
-| --- | --- |
-| ISRO – Space Applications Centre | Research internship in wideband GaAs pHEMT MMIC amplifier design and simulation |
-| Matrix Comsec | Embedded firmware internship involving C, network communication, secure client–server systems and concurrency |
+## Experience
+
+- **ISRO – Space Applications Centre:** Research internship in wideband GaAs pHEMT MMIC amplifier design and simulation.
+- **Matrix Comsec:** Embedded firmware internship involving C, secure client–server communication, networking and concurrency.
 
 ## Technical toolkit
 
-| Domain | Technologies |
+| Domain | Tools and technologies |
 | --- | --- |
 | Programming | C, Embedded C, Python, Verilog, MATLAB |
 | Embedded systems | STM32, Arduino, RTOS concepts, microcontroller interfacing |
@@ -30,20 +31,24 @@ I am an electronics and communication engineering graduate pursuing a master's i
 
 ## Selected research
 
-**Design and Simulation of a 1–4 GHz Ultra-Wideband MMIC Amplifier in 150 nm GaAs pHEMT Technology**  
-Presented at IEEE SPACE 2026.
+*Design and Simulation of a 1–4 GHz Ultra-Wideband MMIC Amplifier in 150 nm GaAs pHEMT Technology* — presented at IEEE SPACE 2026.
 
-## Portfolio direction
+[Research experience and interests](research.md)
 
-This profile is a growing collection of independent engineering and research projects. Planned areas include:
+## Engineering portfolio
 
-- Real-time scheduling and synchronization experiments
-- Embedded firmware development and runtime instrumentation
-- Formal verification of embedded software
-- Distributed cyber-physical systems
+This is a developing portfolio of independent technical work. The projects below are planned, not completed.
 
-Repositories will be published as implementations become available, with an emphasis on clear documentation, reproducible builds, testing and transparent limitations.
+| Project direction | Status |
+| --- | --- |
+| Real-time scheduling and analysis | Planned |
+| Synchronization and concurrency laboratory | Planned |
+| Embedded software verification | Planned |
+| Runtime tracing and observability | Planned |
+| Distributed cyber-physical systems | Planned |
+
+[Project roadmap](roadmap.md) · [Engineering and reproducibility standards](engineering-standards.md)
 
 ## Collaboration
 
-Open to student research assistant opportunities, research collaborations and engineering projects in embedded systems, real-time computing and cyber-physical systems.
+Open to student research assistant opportunities (HiWi), academic collaborations and engineering projects in embedded systems, real-time computing and cyber-physical systems.
