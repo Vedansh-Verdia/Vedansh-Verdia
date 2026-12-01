@@ -37,15 +37,15 @@ I am an electronics and communication engineering graduate interested in reliabl
 
 ## Engineering portfolio
 
-This is a developing portfolio of independent technical work. The projects below are planned, not completed.
+This is a developing portfolio. Initial AI-assisted reference prototypes and validation workflows have been prepared for the following directions. They require independent review, testing and extension before being presented as completed personal projects.
 
 | Project direction | Status |
 | --- | --- |
-| Real-time scheduling and analysis | Planned |
-| Synchronization and concurrency laboratory | Planned |
-| Embedded software verification | Planned |
-| Runtime tracing and observability | Planned |
-| Distributed cyber-physical systems | Planned |
+| Real-time scheduling and analysis | Prototype prepared; validation pending |
+| Synchronization and concurrency laboratory | Prototype prepared; validation pending |
+| Embedded software verification | Prototype prepared; validation pending |
+| Runtime tracing and observability | Prototype prepared; validation pending |
+| Distributed cyber-physical systems | Prototype prepared; validation pending |
 
 [Project roadmap](roadmap.md) · [Engineering and reproducibility standards](engineering-standards.md)
 
